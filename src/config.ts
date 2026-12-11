@@ -11,4 +11,4 @@ export const IS_PREVIEW = false;
  * Opsional: Tempel URL Web App Google Apps Script (/exec) di sini jika ingin
  * otomatis terhubung ke Spreadsheet saat aplikasi dibuka di Vercel.
  */
-export const DEFAULT_GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbwRRidmVxa7J9csD7rFJ0mC3Dxrg8PhwAq_0u1z6hay5yJ2cM2Hph6HPE33icsX11hG/exec';
+export const DEFAULT_GAS_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbzKpSB-wHG3XE0CM1c8HIv-Ax5wQFnLPRwYsA6iF5TJVeA84b-VsCrXq5Fu-8BGMt4plQ/exec';
